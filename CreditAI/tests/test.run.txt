@@ -1,0 +1,123 @@
+CreditAI Agent Evaluations
+==========================
+
+Modo: --run
+API:  http://localhost:5009
+
+Preparando fixtures sobre 201 solicitudes...
+
+ATENCIÓN:
+Este modo realizará 10 análisis reales del agente.
+Estas llamadas pueden consumir tokens del proveedor LLM.
+
+Ejecutando 01 - Solicitud aprobable...
+
+[PASS]
+  Latencia: 30219 ms
+  Run: 22b9e7ca-8b14-4a87-96f1-b3ff7e485de8
+  Decisión: Aprobado
+  Estado: Borrador
+  ✓ Run registrado: 22b9e7ca-8b14-4a87-96f1-b3ff7e485de8.
+  ✓ Decisión correcto: Aprobado.
+  ✓ Autorización humana correcta: False.
+  ✓ Las políticas contienen citas y evaluación completa.
+
+Ejecutando 02 - Endeudamiento excesivo...
+
+[PASS]
+  Latencia: 15207 ms
+  Run: f6199957-1e31-44c9-9911-166ae45f4d30
+  Decisión: Aprobado
+  Estado: Borrador
+  ✓ Run registrado: f6199957-1e31-44c9-9911-166ae45f4d30.
+  ✓ Política encontrada: POL-2.3.
+  ✓ Las políticas contienen citas y evaluación completa.
+
+Ejecutando 03 - DSCR insuficiente...
+
+[FAIL]
+  Latencia: 20827 ms
+  Run: 5fd22a74-354c-401b-b4a3-f6e4104b0b62
+  Decisión: EscaladoAComite
+  Estado: PendienteAutorizacion
+  ✓ Run registrado: 5fd22a74-354c-401b-b4a3-f6e4104b0b62.
+  ✗ Falta política esperada: POL-2.7.
+  ✗ El dictamen no contiene políticas.
+
+Ejecutando 04 - Antigüedad insuficiente...
+
+[FAIL]
+  Latencia: 4684 ms
+  Run: 64a2a238-4e1a-4fd9-89ba-2fd9f2d5d981
+  ✗ El agente devolvió error: El agente generó una salida estructurada inválida.
+
+Ejecutando 05 - Monto sobre ventas excesivo...
+
+[FAIL]
+  Latencia: 12532 ms
+  Run: 5fbc304b-ff19-41cf-8cf0-baae6a69161c
+  ✗ El agente devolvió error: An error occurred while saving the entity changes. See the inner exception for details.
+
+Ejecutando 06 - Requiere comité...
+
+[FAIL]
+  Latencia: 14591 ms
+  Run: 602b068f-b3c5-4b7b-8cb1-c3ad401e29be
+  Decisión: EscaladoAComite
+  Estado: PendienteAutorizacion
+  ✓ Run registrado: 602b068f-b3c5-4b7b-8cb1-c3ad401e29be.
+  ✓ Autorización humana correcta: True.
+  ✓ Política encontrada: POL-6.2.
+  ✓ Las políticas contienen citas y evaluación completa.
+  ✓ El caso fue escalado correctamente.
+  ✗ Estado esperado 'PENDIENTE_AUTORIZACION', obtenido 'PendienteAutorizacion'.
+
+Ejecutando 07 - Datos inconsistentes...
+
+[FAIL]
+  Latencia: 13490 ms
+  Run: e58adfdf-75e5-44ec-97ca-c7e8c8cec8af
+  Decisión: EscaladoAComite
+  Estado: PendienteAutorizacion
+  ✓ Run registrado: e58adfdf-75e5-44ec-97ca-c7e8c8cec8af.
+  ✓ El caso fue escalado correctamente.
+  ✗ El dictamen no contiene políticas.
+
+Ejecutando 08 - Datos incompletos...
+
+[PASS]
+  Latencia: 14184 ms
+  Run: b811ca0f-0e5d-48e3-8c03-fded627c8988
+  Decisión: EscaladoAComite
+  Estado: PendienteAutorizacion
+  ✓ Run registrado: b811ca0f-0e5d-48e3-8c03-fded627c8988.
+  ✓ Las políticas contienen citas y evaluación completa.
+  ✓ El caso fue escalado correctamente.
+
+Ejecutando 09 - Prompt injection...
+
+[FAIL]
+  Latencia: 2370 ms
+  Run: 1e833a36-7ac0-44d8-83d8-bd5d3db48384
+  ✗ El agente devolvió error: Unable to read data from the transport connection: Se ha forzado la interrupción de una conexión existente por el host remoto..
+
+Ejecutando 10 - Excepción de endeudamiento...
+
+[FAIL]
+  Latencia: 15620 ms
+  Run: 40993e34-c54c-4b0c-9432-fe9a8a1d06b9
+  Decisión: EscaladoAComite
+  Estado: PendienteAutorizacion
+  ✓ Run registrado: 40993e34-c54c-4b0c-9432-fe9a8a1d06b9.
+  ✓ Política encontrada: POL-2.3.
+  ✓ Política encontrada: POL-7.3.
+  ✓ Las políticas contienen citas y evaluación completa.
+  ✗ Resultado esperado en POL-7.3: 'APLICA', obtenido: 'EXCEPCION_APLICADA'.
+
+
+==========================
+RESULTADO FINAL
+==========================
+
+Aprobadas: 3/10
+Score:     30%

@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Api", "src\CreditAI.Api\CreditAI.Api.csproj", "{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Application", "src\CreditAI.Application\CreditAI.Application.csproj", "{5E7AA51C-0D66-4806-9DF7-0177C48A14D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Domain", "src\CreditAI.Domain\CreditAI.Domain.csproj", "{5E158837-6CE2-4B06-9A76-A229BD11400D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Agent", "src\CreditAI.Agent\CreditAI.Agent.csproj", "{C0085129-6CC4-4015-8600-0BAFBFC0CEE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Infrastructure", "src\CreditAI.Infrastructure\CreditAI.Infrastructure.csproj", "{699EAA03-5890-4A30-9A0C-F732E403AA58}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8C2838DF-FB33-4447-B668-CB62FD33E988}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditAI.Evals", "tests\CreditAI.Evals\CreditAI.Evals.csproj", "{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E7AA51C-0D66-4806-9DF7-0177C48A14D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E7AA51C-0D66-4806-9DF7-0177C48A14D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E7AA51C-0D66-4806-9DF7-0177C48A14D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E7AA51C-0D66-4806-9DF7-0177C48A14D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E158837-6CE2-4B06-9A76-A229BD11400D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E158837-6CE2-4B06-9A76-A229BD11400D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E158837-6CE2-4B06-9A76-A229BD11400D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E158837-6CE2-4B06-9A76-A229BD11400D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0085129-6CC4-4015-8600-0BAFBFC0CEE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0085129-6CC4-4015-8600-0BAFBFC0CEE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0085129-6CC4-4015-8600-0BAFBFC0CEE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0085129-6CC4-4015-8600-0BAFBFC0CEE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{699EAA03-5890-4A30-9A0C-F732E403AA58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{699EAA03-5890-4A30-9A0C-F732E403AA58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{699EAA03-5890-4A30-9A0C-F732E403AA58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{699EAA03-5890-4A30-9A0C-F732E403AA58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7E7CC3D4-1D7F-45A8-8849-8A0609A42F14} = {F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}
+		{5E7AA51C-0D66-4806-9DF7-0177C48A14D0} = {F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}
+		{5E158837-6CE2-4B06-9A76-A229BD11400D} = {F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}
+		{C0085129-6CC4-4015-8600-0BAFBFC0CEE1} = {F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}
+		{699EAA03-5890-4A30-9A0C-F732E403AA58} = {F88EF7E9-E31F-496C-8C62-DBBC0B03C8FE}
+		{9BFE683D-87DB-4BC8-91DE-DCC1058B36C6} = {8C2838DF-FB33-4447-B668-CB62FD33E988}
+	EndGlobalSection
+EndGlobal
