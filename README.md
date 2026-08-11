@@ -163,9 +163,7 @@ Esta separación permite utilizar el LLM para interpretación y razonamiento sob
 El modelo de datos mantiene separadas las solicitudes, sus indicadores, las políticas configurables, los dictámenes y la información de observabilidad.
 
 
-```md
 ![Modelo entidad-relación](Db-Scripts/ER.png)
-```
 
 Las tablas principales son:
 
