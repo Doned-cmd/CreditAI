@@ -164,7 +164,7 @@ El modelo de datos mantiene separadas las solicitudes, sus indicadores, las pol�
 
 
 ```md
-![Modelo entidad-relación](Db Scripts/ER.png)
+![Modelo entidad-relación](Db-Scripts/ER.png)
 ```
 
 Las tablas principales son:
